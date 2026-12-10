@@ -4,7 +4,9 @@
 
 ## 安装
 
-使用 Harness 自带的远程 MCP 支持。选择 Streamable HTTP，填写 `https://connect.startnoow.com/api/mcp`，用 OAuth 登录。支持配置覆层的 Harness 可将 [StartNoow 服务条目](startnoow-connect.patch.yml) 追加到已有的 `cordis.patch.yml`，保留原有条目。自定义宿主需要加载 MCP 管理器和凭据服务。
+使用 Harness 自带的远程 MCP 支持。选择 Streamable HTTP，填写 `https://connect.startnoow.com/api/mcp`，用 OAuth 登录。
+
+支持配置覆层的 Harness 可以使用 [StartNoow 配置](startnoow-connect.patch.yml)。它使用内置的 `mcp-manager`，已通过 `0.2.2-rc.5` 的启动验证。已有其他 MCP 服务时，将 `startnoow` 项合并进现有 `config.servers`。自定义宿主需要加载 MCP 管理器和凭据服务。
 
 ## 登录与验证
 

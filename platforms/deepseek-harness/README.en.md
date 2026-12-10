@@ -4,7 +4,9 @@
 
 ## Installation
 
-Use the native remote MCP settings in DeepSeek Harness. Select Streamable HTTP, enter `https://connect.startnoow.com/api/mcp`, and select OAuth. If your Harness uses configuration overlays, add the [StartNoow server entry](startnoow-connect.patch.yml) to your existing `cordis.patch.yml`. A custom host needs the MCP manager and credentials provider.
+Use the native remote MCP settings in DeepSeek Harness. Select Streamable HTTP, enter `https://connect.startnoow.com/api/mcp`, and select OAuth.
+
+If your Harness uses configuration overlays, use the [StartNoow configuration](startnoow-connect.patch.yml). It uses the built-in `mcp-manager` and was verified to start on `0.2.2-rc.5`. If you already have other MCP servers, merge the `startnoow` entry into your existing `config.servers`. A custom host needs the MCP manager and credentials provider.
 
 ## Sign-in and verification
 

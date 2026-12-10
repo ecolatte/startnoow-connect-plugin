@@ -1,8 +1,7 @@
-- insert:
-    - id: mcp-server-startnoow-connect
-      name: '@deepseek-ai/dsh-mcp-manager/server'
-      config:
-        serverName: startnoow
+- id: mcp-manager
+  config:
+    servers:
+      startnoow:
         transport: streamable-http
         url: https://connect.startnoow.com/api/mcp
         oauth:
