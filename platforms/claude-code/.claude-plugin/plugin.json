@@ -1,0 +1,8 @@
+{
+  "name": "startnoow-connect",
+  "version": "0.1.0",
+  "description": "Connect Claude Code to authorized StartNoow projects, customer records, Finance, and enterprise records.",
+  "author": { "name": "StartNoow" },
+  "homepage": "https://www.startnoow.com/",
+  "repository": "https://github.com/ecolatte/startnoow-connect-plugin"
+}

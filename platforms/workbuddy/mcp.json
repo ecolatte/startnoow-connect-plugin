@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "startnoow": {
+      "type": "streamableHttp",
+      "url": "https://connect.startnoow.com/api/mcp",
+      "timeout": 30000
+    }
+  }
+}

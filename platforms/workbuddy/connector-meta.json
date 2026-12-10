@@ -1,0 +1,22 @@
+{
+  "name": "StartNoow Connect",
+  "name_zh": "StartNoow Connect",
+  "name_en": "StartNoow Connect",
+  "description": "在授权范围内查看 StartNoow 的项目、客户、财务和企业档案。",
+  "description_zh": "在授权范围内查看 StartNoow 的项目、客户、财务和企业档案。",
+  "description_en": "Read authorized StartNoow projects, customer records, Finance, and enterprise records.",
+  "source": "startnoow-connect",
+  "type": "mcp",
+  "auth_mode": "server-side",
+  "examples_zh": ["查看我能访问的 StartNoow 项目"],
+  "examples_en": ["Show the StartNoow projects I can access"],
+  "server_auth": {
+    "auth_type": "mcp_oauth",
+    "data": {
+      "mcp_oauth": {
+        "server_url": "https://connect.startnoow.com/api/mcp",
+        "scopes": "projects.read custom.read finance.read enterprise.read"
+      }
+    }
+  }
+}

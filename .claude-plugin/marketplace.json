@@ -1,0 +1,11 @@
+{
+  "name": "startnoow",
+  "owner": { "name": "StartNoow" },
+  "metadata": { "description": "StartNoow plugins for Claude Code." },
+  "plugins": [
+    {
+      "name": "startnoow-connect",
+      "source": "./platforms/claude-code"
+    }
+  ]
+}

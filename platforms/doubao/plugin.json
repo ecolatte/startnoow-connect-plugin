@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "startnoow-connect",
+  "version": "0.1.1",
+  "description": "在授权范围内查询和办理 StartNoow 的项目任务、客户咨询、财务与企业档案。",
+  "extensions": {
+    "com.doubao": {
+      "displayName": {
+        "zh": "StartNoow Connect",
+        "en": "StartNoow Connect"
+      },
+      "displayDescription": {
+        "zh": "在授权范围内查询和办理 StartNoow 的项目任务、客户咨询、财务与企业档案。",
+        "en": "Work with authorized StartNoow projects, consultations, Finance and enterprise records."
+      },
+      "icon": "./com.doubao/assets/icon.png",
+      "privacyPolicyUrl": "https://www.startnoow.com/privacy",
+      "isMinorIncluded": "false",
+      "mcpServers": {
+        "startnoow": {
+          "displayName": {
+            "zh": "StartNoow Connect",
+            "en": "StartNoow Connect"
+          },
+          "displayDescription": {
+            "zh": "在授权范围内查询和办理 StartNoow 的项目任务、客户咨询、财务与企业档案。",
+            "en": "Work with authorized StartNoow projects, consultations, Finance and enterprise records."
+          }
+        }
+      }
+    }
+  }
+}

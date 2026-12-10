@@ -1,6 +1,18 @@
-# StartNoow Connect for Codex
+# StartNoow Connect
 
 StartNoow Connect lets Codex work with the projects, client consultations, finances, and company records you can access in StartNoow. The plugin connects to StartNoow’s hosted MCP service. You sign in to StartNoow and approve access for each product.
+
+## 各平台安装
+
+| 平台 | 源码与接入方式 |
+| --- | --- |
+| Codex | 通过下方命令安装已发布插件 |
+| DeepSeek Harness | [已内置远程 MCP 的 Harness 配置](platforms/deepseek-harness/) |
+| WorkBuddy | [WorkBuddy 连接器源码](platforms/workbuddy/) |
+| 豆包 | [用于豆包调试和送审的插件源码](platforms/doubao/) |
+| Claude Code | [Claude Code 插件源及安装说明](platforms/claude-code/) |
+
+各平台共用 StartNoow Connect 的 MCP 服务。登录后的产品访问范围由 StartNoow 账号权限及本次授权决定。平台内发布与生产 OAuth 验收状态见各平台说明。
 
 ## 安装
 

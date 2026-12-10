@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "startnoow": {
+      "type": "http",
+      "url": "https://connect.startnoow.com/api/mcp"
+    }
+  }
+}
