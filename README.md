@@ -1,31 +1,20 @@
 # StartNoow Connect
 
-StartNoow Connect lets Codex work with the projects, client consultations, finances, and company records you can access in StartNoow. The plugin connects to StartNoow’s hosted MCP service. You sign in to StartNoow and approve access for each product.
+[简体中文](README.md) · [English](README.en.md)
 
-## 各平台安装
-
-| 平台 | 源码与接入方式 |
-| --- | --- |
-| Codex | 通过下方命令安装已发布插件 |
-| DeepSeek Harness | [已内置远程 MCP 的 Harness 配置](platforms/deepseek-harness/) |
-| WorkBuddy | [WorkBuddy 连接器源码](platforms/workbuddy/) |
-| 豆包 | [用于豆包调试和送审的插件源码](platforms/doubao/) |
-| Claude Code | [Claude Code 插件源及安装说明](platforms/claude-code/) |
-
-各平台共用 StartNoow Connect 的 MCP 服务。登录后的产品访问范围由 StartNoow 账号权限及本次授权决定。平台内发布与生产 OAuth 验收状态见各平台说明。
+StartNoow Connect 将 Agent 接入 StartNoow 的项目、客户咨询、财务和企业档案。各平台使用同一个 MCP 服务。登录 StartNoow 后，按需授权要使用的产品。
 
 ## 安装
 
-在终端添加 StartNoow 插件源，然后安装插件。
+| 平台 | 安装方式 | 安装文档 |
+| --- | --- | --- |
+| Codex | Codex 插件源 | [安装说明](platforms/codex/README.md) · [下载 v0.1.3 ZIP](https://github.com/ecolatte/startnoow-connect-plugin/releases/download/v0.1.3/StartNoow-Connect-Codex-0.1.3.zip) |
+| DeepSeek Harness | 远程 MCP 配置 | [安装说明](platforms/deepseek-harness/README.md) |
+| WorkBuddy | WorkBuddy 连接器 | [安装说明](platforms/workbuddy/README.md) |
+| 豆包 | 豆包插件 | [安装说明](platforms/doubao/README.md) |
+| Claude Code | Claude Code 插件源 | [安装说明](platforms/claude-code/README.md) |
 
-```sh
-codex plugin marketplace add ecolatte/startnoow-connect-plugin
-codex plugin add startnoow-connect@startnoow
-```
-
-在 Codex 桌面端也可以打开「插件」，从 **StartNoow** 插件源选择 **StartNoow** 并安装。安装后新建聊天，在插件提示中登录 StartNoow，并依次确认 Project、Custom、财务和企业档案的权限。
-
-[Codex 插件源安装文档](https://developers.openai.com/plugins/build/plugins#add-a-marketplace-from-the-cli)
+各页面提供本平台的安装、登录和验收状态。实际可用的工具由 StartNoow 账号的产品角色和本次授权决定。
 
 ## 开始使用
 
@@ -36,8 +25,8 @@ codex plugin add startnoow-connect@startnoow
 
 可以先试「查看我能访问的 StartNoow 项目」，或「在 StartNoow 里回顾昨天的任务进展」。
 
-## 更新与授权
+## 管理连接
 
-运行 `codex plugin marketplace upgrade startnoow` 刷新插件源。业务数据的读写权限由各产品的角色和本次授权共同决定。
+可在 StartNoow Connect 查看和撤销现有连接。
 
-[管理连接和撤销授权](https://connect.startnoow.com/connections) · [StartNoow 官网](https://www.startnoow.com/) · [支持](https://www.startnoow.com/contact) · [隐私政策](https://www.startnoow.com/privacy) · [服务条款](https://www.startnoow.com/terms)
+[管理连接](https://connect.startnoow.com/connections) · [官网支持文档](https://design.shiliai.com/ai-support.html?lang=zh) · [联系我们](https://www.startnoow.com/contact) · [隐私政策](https://www.startnoow.com/privacy) · [服务条款](https://www.startnoow.com/terms)
