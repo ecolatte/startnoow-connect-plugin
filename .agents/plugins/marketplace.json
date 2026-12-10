@@ -1,0 +1,20 @@
+{
+  "name": "startnoow",
+  "interface": {
+    "displayName": "StartNoow"
+  },
+  "plugins": [
+    {
+      "name": "startnoow-connect",
+      "source": {
+        "source": "local",
+        "path": "./plugins/startnoow-connect"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

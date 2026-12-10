@@ -1,0 +1,16 @@
+{
+  "name": "startnoow-connect",
+  "version": "0.1.3",
+  "description": "在独立授权的范围内使用 StartNoow 已连接的产品",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "StartNoow",
+    "shortDescription": "在独立授权的范围内使用 StartNoow 已连接的产品",
+    "developerName": "StartNoow",
+    "category": "Productivity",
+    "websiteURL": "https://www.startnoow.com/connect",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

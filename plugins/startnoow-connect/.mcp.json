@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "startnoow": {
+      "url": "https://connect.startnoow.com/api/mcp",
+      "oauth": {
+        "client_id": "startnoow-codex"
+      },
+      "scopes": [
+        "projects.read",
+        "projects.write",
+        "custom.read",
+        "custom.write",
+        "finance.read",
+        "finance.write",
+        "enterprise.read",
+        "enterprise.write"
+      ]
+    }
+  }
+}
